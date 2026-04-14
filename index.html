@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>API</title>
+
+    <!-- FAVICON -->
+    <link rel="shortcut icon" sizes="16x16" href="./favicons/favicon-16x16.png" type="image/x-icon"/>
+
+    <!-- LINK CSS -->
+    <link rel="stylesheet" href="./css/styles.css"/>
+
+    <!-- LINK JS -->
+    <script src="./js/scripts.js" defer></script>
+  </head>
+  <body>
+
+    <main>
+        <img src="" alt="pokemon" class="pokemon__image " />
+
+        <h1 class="pokemon__data">
+            <span class="pokemon__number"></span> -
+            <span class="pokemon__name"></span>
+        </h1>
+
+        <form id="form">
+            <input type="text" name="search" id="search" placeholder="Name or Number" required />
+        </form>
+
+        <div class="buttons">
+            <button class="button btn__prev">Prev</button>
+            <button class="button btn__next">Next</button>
+        </div>
+
+        <img src="./images/pokedex.png" alt="pokedex" class="pokedex">
+    </main>
+
+    <!-- <script>
+      // API LINK: https://pokeapi.co/api/v2/pokemon
+
+      const API_URL = "https://pokeapi.co/api/v2/pokemon";
+      // const API_LOCAL = "https://localhost:3000/produtos"
+
+      // fetch -> Interface nativa do js, que faz as requisições
+      // .then() -> método que vai tratar, ficar responsavel pelas promises
+      fetch(API_URL)
+        .then((response) => response.json())
+        .then((data) => console.log(data))
+        .catch((error) => console.error(error));
+
+      async function fetchData() {
+        try {
+          const res = await fetch(API_URL);
+          const data = await res.json();
+
+          console.log("Resultado da função", data);
+        } catch (error) {
+          console.error(error);
+        }
+      }
+      fetchData();
+    </script> -->
+  </body>
+</html>
